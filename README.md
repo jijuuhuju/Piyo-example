@@ -1,8 +1,8 @@
-# Piyo Project
+# KeyPro Project
 
-This is a Piyo project.
+This is a KeyPro project.
 
-The project contains a public Piyo Key.
+The project contains a public KeyPro Key.
 
 The key is not confidential.
-Use Piyo Loader to load this project and obtain the key.
+Use KeyPro Loader to load this project and obtain the key.
