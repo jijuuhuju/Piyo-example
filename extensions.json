@@ -1,0 +1,8 @@
+const KeyProExtensions = {
+    keyEffects: {
+        "key-xxx-xxx": {
+            color: "purple",
+            message: "Special color unlocked!"
+        }
+    }
+};
