@@ -1,0 +1,7 @@
+{
+  "format": "keypro",
+  "version": "1.0",
+  "name": "My KeyPro Project",
+  "keyFile": "hereisthekey.txt",
+  "extension": "extensions.js"
+}
